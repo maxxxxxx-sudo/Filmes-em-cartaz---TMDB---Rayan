@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filmes em Cartaz - TMDB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="topo">
+      <h1>Filmes em Cartaz</h1>
+      <p>Pesquise filmes por título ou descrição</p>
+      
+      <input type="text" id="campoPesquisa" placeholder="Digite o nome do filme ou descrição..." style="width: 100%; padding: 10px; margin-top: 15px; font-size: 16px; border: 1px solid #d7e6f3; border-radius: 4px; box-sizing: border-box;">
+    </div>
+
+    <div id="mensagem" class="mensagem">Carregando filmes...</div>
+
+    <div id="listaFilmes" class="lista-filmes"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
